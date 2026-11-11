@@ -12,6 +12,7 @@
 /analysis_results*.json
 /solana_posts.json
 /solana_new_posts.csv
+/bloomberg_articles.json
 /received_images/
 *.log
 
