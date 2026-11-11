@@ -1,3 +1,31 @@
-misc.xml
-workspace.xml
-Sentiment_Analyzer.iml
+# ── Secrets ────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Scraped data & analysis outputs ────────────────────────────────────────
+# Article text belongs to its publishers; never commit it.
+/articles.json
+/extracted_articles*.json
+/ExtractedArticles/
+/ArticleURLs/
+/analysis_results*.json
+/solana_posts.json
+/solana_new_posts.csv
+/received_images/
+*.log
+
+# Generated charts
+/*.png
+
+# ── Python ─────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ── Editors & OS ───────────────────────────────────────────────────────────
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

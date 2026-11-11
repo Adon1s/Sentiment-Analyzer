@@ -4,12 +4,13 @@ Usage:
 python AnalyzeImages.py --image_file "TestPhoto.jpg"
 """
 import fire
+import os
 import base64
 import requests
 from pathlib import Path
 
 # Remote LM Studio server (fallback)
-LM_STUDIO_URL = "http://localhost:1234"
+LM_STUDIO_URL = os.environ.get("LM_STUDIO_URL", "http://localhost:1234")
 
 
 def analyze_image_local(image_path, model_name=None):
