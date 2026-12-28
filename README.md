@@ -4,8 +4,6 @@
 
 This project collects financial news articles and Reddit posts, then uses a **local LLM** (Llama 3 through [LM Studio](https://lmstudio.ai/)) to score each article for how relevant it is to the markets and how much it could move them. The scored results are then analyzed statistically and visualized.
 
-<!-- TODO: add a chart here, e.g. correlation_heatmap.png or rolling_avg_scores.png -->
-
 ## How it works
 
 ```mermaid
